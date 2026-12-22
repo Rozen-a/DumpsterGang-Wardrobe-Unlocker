@@ -424,3 +424,18 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+# Local wardrobe save data and diagnostic artifacts
+*.sav
+*.jmap
+UE4SS_ObjectDump.txt
+UE4SS.log
+WardrobeUnlockBackups/
+SaveGames/
+SaveBackups/
+[Bb]uild/
+
+# Keep only explicitly distributed executable files
+*.exe
+!dist/DG_WardrobeUnlock_Offline_CN.exe
+!dist/DG_WardrobeUnlock_Offline_EN.exe

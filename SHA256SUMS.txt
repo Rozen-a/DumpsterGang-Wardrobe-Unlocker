@@ -1,0 +1,2 @@
+3ac7b6390c1c0a5dc26348bd7b602cd738175832a84fdc48f6f42b6d91dbe892  dist/DG_WardrobeUnlock_Offline_CN.exe
+1b541bb3c74425acf2ae08b7e4b736f47f5c4f99396f0aa09ca0ee10c6446f47  dist/DG_WardrobeUnlock_Offline_EN.exe
