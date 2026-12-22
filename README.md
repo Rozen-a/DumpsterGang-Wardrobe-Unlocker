@@ -54,6 +54,26 @@
 
 其他平台、游戏更新后的版本尚未验证。
 
+## 项目结构
+
+```text
+DumpsterGang-Wardrobe-Unlocker/
+├── README.md                          # 中文使用说明
+├── README.en.md                       # 英文使用说明
+├── LICENSE                            # MIT 许可证
+├── .gitignore                         # Git 忽略规则
+├── SHA256SUMS.txt                      # 发布文件校验值
+├── build.cmd                          # 编译与自检脚本
+├── dist/                              # v1.0 可执行文件
+│   ├── DG_WardrobeUnlock_Offline_CN.exe # 中文版
+│   └── DG_WardrobeUnlock_Offline_EN.exe # 英文版
+└── src/                               # C# 源码
+    ├── en/
+    │   └── WardrobeUnlock.cs           # 英文版源码
+    └── zh-CN/
+        └── WardrobeUnlock.cs           # 中文版源码
+```
+
 ## 源码与编译
 
 使用 C# 和 Windows .NET Framework。源码位于 [src/en](src/en) 与 [src/zh-CN](src/zh-CN)。可在带有 .NET Framework C# 编译器的 Windows 上运行 `build.cmd`，生成文件位于 `build/`，并执行只读自检。

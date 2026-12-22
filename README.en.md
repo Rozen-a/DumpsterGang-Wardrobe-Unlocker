@@ -54,6 +54,26 @@ If all 63 known cosmetics are already unlocked, the tool reports that no changes
 
 Other platforms and future game builds have not been verified.
 
+## Project structure
+
+```text
+DumpsterGang-Wardrobe-Unlocker/
+├── README.md                          # Chinese instructions
+├── README.en.md                       # English instructions
+├── LICENSE                            # MIT License
+├── .gitignore                         # Git ignore rules
+├── SHA256SUMS.txt                      # Download checksums
+├── build.cmd                          # Build and self-test script
+├── dist/                              # v1.0 executables
+│   ├── DG_WardrobeUnlock_Offline_CN.exe # Chinese edition
+│   └── DG_WardrobeUnlock_Offline_EN.exe # English edition
+└── src/                               # C# source code
+    ├── en/
+    │   └── WardrobeUnlock.cs           # English source
+    └── zh-CN/
+        └── WardrobeUnlock.cs           # Chinese source
+```
+
 ## Source and build
 
 The tool is written in C# for Windows .NET Framework. See [src/en](src/en) and [src/zh-CN](src/zh-CN). On Windows with the .NET Framework C# compiler, run `build.cmd` to compile both variants into `build/` and run their self-tests without editing any live game saves.
